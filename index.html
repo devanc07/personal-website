@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deva Nanda C | CSE Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Deva Nanda C — First-year Computer Science and Engineering student at NSS College of Engineering, Palakkad. Aspiring Software Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero" id="nav-logo">DNC<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internships &amp; Opportunities
+      </div>
+      <h1 class="hero-name">
+        Hi, I'm <span class="gradient-text">Deva Nanda C</span>
+      </h1>
+      <p class="hero-title">
+        <span class="typed-text" id="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-desc">
+        A passionate first-year CSE student with a love for building things that matter.
+        Currently exploring cybersecurity, Python development, and modern web technologies.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="hero-projects-btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline" id="hero-contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:nc07deva@gmail.com" class="social-icon" id="hero-email" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/deva-nanda-c" target="_blank" class="social-icon" id="hero-linkedin"
+          aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/devanc07" target="_blank" class="social-icon" id="hero-github" aria-label="GitHub"
+          title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card" id="hero-code-card">
+        <div class="code-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-file">about_me.py</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">class</span> <span class="cls">Deva Nanda C</span>:
+  <span class="kw">def</span> <span class="fn">__init__</span>(self):
+    self.name   = <span class="str">"Deva Nanda C"</span>
+    self.role   = <span class="str">"CSE Student"</span>
+    self.college = <span class="str">"NSSCE, Palakkad"</span>
+    self.year   = <span class="str">"1st Year B.Tech"</span>
+    self.loves  = [
+      <span class="str">"Python"</span>,
+      <span class="str">"Cybersecurity"</span>,
+      <span class="str">"Web Dev"</span>,
+    ]
+    self.goal   = <span class="str">"Build great software"</span>
+
+  <span class="kw">def</span> <span class="fn">say_hello</span>(self):
+    <span class="kw">return</span> <span class="str">"Let's build something!"</span>
+</code></pre>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card" id="about-card">
+          <div class="about-avatar">
+            <div class="avatar-ring">
+              <div class="avatar-inner">DN</div>
+            </div>
+            <div class="avatar-badge">B.Tech CSE</div>
+          </div>
+          <div class="about-info-grid">
+            <div class="info-chip">
+              <span class="chip-icon">🎓</span>
+              <span>NSS College of Engineering</span>
+            </div>
+            <div class="info-chip">
+              <span class="chip-icon">📍</span>
+              <span>Palakkad, Kerala</span>
+            </div>
+            <div class="info-chip">
+              <span class="chip-icon">📅</span>
+              <span>2025 – Present</span>
+            </div>
+            <div class="info-chip">
+              <span class="chip-icon">🏆</span>
+              <span>96.92% in Higher Secondary</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-para">
+            I'm <strong>Deva Nanda C</strong>, a motivated first-year B.Tech student in
+            Computer Science Engineering at <em>NSS College of Engineering, Palakkad</em>.
+            My journey in tech started with a strong academic foundation — scoring <strong>96.92%</strong>
+            in Higher Secondary Computer Science at St. Vincent EMHSS, Palai.
+          </p>
+          <p class="about-para">
+            I have a strong interest in <strong>cybersecurity</strong> and <strong>software development</strong>.
+            I enjoy building beginner-level projects using Python and web technologies,
+            and I'm passionate about learning through hands-on practice. I thrive on
+            problem-solving and love picking up new skills fast.
+          </p>
+          <div class="about-interests">
+            <span class="interest-tag">🔐 Cybersecurity</span>
+            <span class="interest-tag">🐍 Python</span>
+            <span class="interest-tag">🌐 Web Development</span>
+            <span class="interest-tag">📚 Reading</span>
+            <span class="interest-tag">💡 Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">My Toolkit</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" id="skill-prog">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚡</span>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--w:70%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML &amp; CSS</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--w:65%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-level">Beginner</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="--w:45%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools &amp; Technologies</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Tkinter</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Linux Basics</span>
+            <span class="skill-tag">Cybersecurity</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-soft">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤝</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag soft">Problem Solving</span>
+            <span class="skill-tag soft">Consistency</span>
+            <span class="skill-tag soft">Discipline</span>
+            <span class="skill-tag soft">Quick Learner</span>
+            <span class="skill-tag soft">Attention to Detail</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-lang">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🌏</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag lang">Malayalam <em>(Native)</em></span>
+            <span class="skill-tag lang">English <em>(Fluent)</em></span>
+            <span class="skill-tag lang">Hindi <em>(Fluent)</em></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Projects</span>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card" id="project-1">
+          <div class="project-top">
+            <div class="project-icon">🔐</div>
+            <div class="project-links">
+              <a href="https://github.com/devanc07" target="_blank" class="proj-link" aria-label="GitHub"
+                title="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Password Security Analyzer</h3>
+          <p class="project-desc">
+            A desktop application built with Python and Tkinter that analyzes password strength in real-time.
+            Features include security suggestions, secure password generation, and a clean GUI experience.
+          </p>
+          <ul class="project-highlights">
+            <li>Analyzes password strength with visual feedback</li>
+            <li>Suggests improvements for weak passwords</li>
+            <li>Generates cryptographically secure passwords</li>
+            <li>Hands-on experience with GUI development &amp; debugging</li>
+          </ul>
+          <div class="project-techs">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Tkinter</span>
+            <span class="tech-badge">GUI Dev</span>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-2">
+          <div class="project-top">
+            <div class="project-icon">🌐</div>
+            <div class="project-links">
+              <a href="https://github.com/devanc07" target="_blank" class="proj-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-desc">
+            A responsive and modern personal portfolio website built from scratch using HTML, CSS, and JavaScript.
+            Features smooth animations, dark theme, and a clean design that showcases skills and projects effectively.
+          </p>
+          <ul class="project-highlights">
+            <li>Fully responsive across all devices</li>
+            <li>Custom CSS animations and transitions</li>
+            <li>SEO optimized with semantic HTML</li>
+            <li>Dark themed with modern UI design</li>
+          </ul>
+          <div class="project-techs">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--wip" id="project-3">
+          <div class="project-top">
+            <div class="project-icon">🔒</div>
+            <div class="project-links">
+              <span class="wip-badge">In Progress</span>
+            </div>
+          </div>
+          <h3 class="project-title">Cybersecurity Learning Hub</h3>
+          <p class="project-desc">
+            A web-based platform designed for absolute beginners in cybersecurity. The platform provides
+            curated resources, mini-challenges, and learning paths to help newcomers break into the field.
+          </p>
+          <ul class="project-highlights">
+            <li>Curated beginner-friendly resources</li>
+            <li>Interactive learning path system</li>
+            <li>Mini CTF (Capture The Flag) challenges</li>
+            <li>Community-driven content updates</li>
+          </ul>
+          <div class="project-techs">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">HTML/CSS</span>
+            <span class="tech-badge">Cybersecurity</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="section section-alt" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Resume</span>
+        <h2 class="section-title">My Resume</h2>
+      </div>
+      <div class="resume-wrapper">
+        <div class="resume-card" id="resume-card">
+          <div class="resume-preview">
+            <div class="resume-doc-icon">📄</div>
+            <div class="resume-doc-lines">
+              <div class="doc-line w80"></div>
+              <div class="doc-line w60"></div>
+              <div class="doc-line w90"></div>
+              <div class="doc-line w50"></div>
+              <div class="doc-line w70"></div>
+              <div class="doc-line w85"></div>
+            </div>
+          </div>
+          <div class="resume-info">
+            <h3>Deva Nanda C</h3>
+            <p class="resume-subtitle">Computer Science &amp; Engineering Student</p>
+            <p class="resume-desc">
+              A one-page resume highlighting my education, technical skills, projects,
+              and achievements. Regularly updated as I learn and grow.
+            </p>
+            <div class="resume-highlights">
+              <div class="res-chip">🎓 B.Tech CSE</div>
+              <div class="res-chip">📊 96.92% (XII)</div>
+              <div class="res-chip">🐍 Python Dev</div>
+            </div>
+            <div class="resume-actions">
+              <a href="resume.pdf" id="resume-download-btn" class="btn btn-primary" download="DevanandaC_Resume.pdf">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download Resume
+              </a>
+              <a href="resume.pdf" id="resume-view-btn" class="btn btn-outline" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                View Online
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">
+          Whether you have a question, a project idea, or just want to say hi —
+          my inbox is always open!
+        </p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:nc07deva@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+          <div class="contact-card-content">
+            <h3>Email</h3>
+            <p>nc07deva@gmail.com</p>
+          </div>
+          <div class="contact-card-arrow">→</div>
+        </a>
+
+        <a href="https://linkedin.com/in/deva-nanda-c" target="_blank" class="contact-card" id="contact-linkedin">
+          <div class="contact-card-icon linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </div>
+          <div class="contact-card-content">
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/deva-nanda-c</p>
+          </div>
+          <div class="contact-card-arrow">→</div>
+        </a>
+
+        <a href="https://github.com/devanc07" target="_blank" class="contact-card" id="contact-github">
+          <div class="contact-card-icon github">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </div>
+          <div class="contact-card-content">
+            <h3>GitHub</h3>
+            <p>github.com/devanc07</p>
+          </div>
+          <div class="contact-card-arrow">→</div>
+        </a>
+
+        <div class="contact-card" id="contact-location">
+          <div class="contact-card-icon location">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <div class="contact-card-content">
+            <h3>Location</h3>
+            <p>Thrissur, Kerala, India</p>
+          </div>
+          <div class="contact-card-arrow">📍</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-text">
+        Designed &amp; Built by <span class="gradient-text">Deva Nanda C</span>
+      </p>
+      <p class="footer-sub">NSS College of Engineering · B.Tech CSE · 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
